@@ -18,8 +18,6 @@ export function setStoredApiKey(key: string): void {
 
 export function validateApiKeyFormat(key: string): string | null {
   if (!key.trim()) return null
-  if (!key.startsWith('AIza')) return 'API Key phải bắt đầu bằng "AIza"'
-  if (key.length < 35) return 'API Key có vẻ quá ngắn'
   return null
 }
 
@@ -75,7 +73,7 @@ export function AdminPage() {
                 type={showKey ? 'text' : 'password'}
                 value={apiKey}
                 onChange={handleChange}
-                placeholder="AIzaSy..."
+                placeholder="Gemini API Key"
                 autoComplete="off"
                 aria-describedby="adminApiKeyHelp"
               />
@@ -89,7 +87,7 @@ export function AdminPage() {
               </button>
             </div>
             <span id="adminApiKeyHelp" className="hint">
-              {apiKey && !error ? `Đã lưu: ${maskApiKey(apiKey)}` : 'Key bắt đầu bằng AIza...'}
+              {apiKey && !error ? `Đã lưu: ${maskApiKey(apiKey)}` : 'Nhập Gemini API Key của bạn'}
             </span>
             {error && <span className="input-error">{error}</span>}
           </div>
