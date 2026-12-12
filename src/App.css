@@ -497,6 +497,202 @@ body {
   background: var(--bg-panel);
 }
 
+/* Settings Page (replaces old settings-panel) */
+.settings-page {
+  position: fixed;
+  inset: 0;
+  background: rgba(45, 42, 38, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  z-index: 100;
+  animation: fadeIn 0.2s ease;
+}
+
+.settings-page .settings-content {
+  background: var(--bg-panel);
+  border-radius: var(--radius);
+  padding: 0;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: var(--shadow-hover);
+  animation: slideUp 0.3s ease;
+  overflow: hidden;
+}
+
+.settings-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border);
+  background: var(--accent-light);
+}
+
+.settings-header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: var(--accent);
+}
+
+.settings-header .btn-close {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+  transition: color var(--transition), background var(--transition);
+}
+
+.settings-header .btn-close:hover {
+  color: var(--error);
+  background: var(--error-bg);
+}
+
+.settings-body {
+  padding: 24px;
+}
+
+.info-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.info-card h3 {
+  margin: 0 0 12px;
+  font-size: 0.95rem;
+  color: var(--accent);
+}
+
+.info-card ol {
+  margin: 0 0 12px;
+  padding-left: 20px;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.info-card li {
+  margin-bottom: 6px;
+}
+
+.info-card a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.info-card a:hover {
+  text-decoration: underline;
+}
+
+.info-card .note {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.info-card .note strong {
+  color: var(--text);
+}
+
+.api-key-input-wrapper {
+  display: flex;
+  gap: 8px;
+}
+
+.api-key-input-wrapper input {
+  flex: 1;
+}
+
+.btn-toggle-visibility {
+  background: var(--bg);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 16px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all var(--transition);
+  min-width: 52px;
+}
+
+.btn-toggle-visibility:hover {
+  border-color: var(--accent);
+  background: var(--accent-light);
+}
+
+.input-error {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: var(--error);
+}
+
+.settings-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.btn-save,
+.btn-clear-key {
+  padding: 12px 24px;
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.btn-save {
+  flex: 1;
+  background: var(--accent);
+  color: white;
+  border: none;
+}
+
+.btn-save:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+.btn-save:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-clear-key {
+  background: var(--bg);
+  color: var(--error);
+  border: 2px solid var(--error);
+}
+
+.btn-clear-key:hover {
+  background: var(--error);
+  color: white;
+}
+
+.settings-footer {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+
+.settings-footer a {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.settings-footer a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
 /* Scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
