@@ -1,5 +1,4 @@
 import { useState, useCallback, useRef } from 'react'
-import { Link } from 'react-router-dom'
 import './App.css'
 
 // Types
@@ -213,9 +212,6 @@ Ví dụ: "Thêm 3 tay cành chính ở 1/3 thân, góc 45°, cành lá rậm, c
       {/* Header */}
       <header className="header">
         <h1>🌿 Bonsai369 Design Studio</h1>
-        <nav className="header-nav">
-          <Link to="/admin" className="admin-link">🔐 Admin</Link>
-        </nav>
       </header>
 
       <main className="main">
@@ -284,7 +280,7 @@ Ví dụ: "Thêm 3 tay cành chính ở 1/3 thân, góc 45°, cành lá rậm, c
 
           {!apiKey && (
             <div className="no-api-key-notice">
-              ⚠️ Chưa có API Key. Vào <Link to="/admin">/admin</Link> để cấu hình Gemini API Key.
+              ⚠️ Chưa có API Key. Vào <a href="/admin">/admin</a> để cấu hình Gemini API Key.
             </div>
           )}
         </section>

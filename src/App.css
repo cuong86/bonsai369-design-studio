@@ -74,31 +74,6 @@ body {
   background: var(--accent-light);
 }
 
-/* Header nav / admin link */
-.header-nav {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.admin-link {
-  display: inline-flex;
-  align-items: center;
-  padding: 8px 16px;
-  background: var(--accent-light);
-  color: var(--accent);
-  border-radius: var(--radius-sm);
-  font-size: 0.9rem;
-  font-weight: 600;
-  text-decoration: none;
-  transition: all var(--transition);
-}
-
-.admin-link:hover {
-  background: var(--accent);
-  color: white;
-}
-
 /* No API key notice */
 .no-api-key-notice {
   margin-top: 16px;
